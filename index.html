@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Legacy of Dr. Evelyn Reed - A Modern Tribute</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- GSAP (GreenSock Animation Platform) & ScrollTrigger Plugin -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="cursor"></div>
+
+    <header class="hero">
+        <video autoplay muted loop playsinline class="hero-video" poster="https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?q=80&w=2071&auto=format&fit=crop">
+            <source src="https://assets.mixkit.co/videos/preview/mixkit-stars-in-space-1610-large.mp4" type="video/mp4">
+        </video>
+        <div class="hero-overlay"></div>
+        <div class="hero-content h-full w-full flex flex-col justify-center items-center text-center text-white">
+            <h1 class="text-6xl md:text-9xl lg:text-[10rem] serif leading-none">
+                <span>E</span><span>v</span><span>e</span><span>l</span><span>y</span><span>n</span>
+                <span> </span>
+                <span>R</span><span>e</span><span>e</span><span>d</span>
+            </h1>
+            <p class="text-xl md:text-2xl mt-4 tracking-widest uppercase" id="hero-subtitle">The Stargazer's Legacy</p>
+        </div>
+    </header>
+
+    <div class="container mx-auto px-6 md:px-12">
+        <section class="content-section text-center">
+            <h2 class="text-3xl md:text-5xl serif max-w-4xl mx-auto leading-tight" id="intro-text">
+                Her gaze was not fixed upon the ground, but aimed at the cosmos. She sought not to conquer worlds, but to understand our place among them.
+            </h2>
+        </section>
+
+        <section class="content-section">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="pr-8">
+                    <h3 class="text-5xl serif mb-4">The Formative Years</h3>
+                    <p class="text-lg text-secondary-text leading-relaxed">Born under a vast, rural sky in 1925, Evelyn's curiosity was ignited by the nightly celestial ballet. This childhood wonderment became the bedrock of a life dedicated to unraveling the universe's grand design.</p>
+                </div>
+                <div class="h-[60vh] rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=2072&auto=format&fit=crop" alt="Child looking at stars" class="w-full h-full object-cover" id="formative-img">
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <section class="horizontal-scroll-section">
+        <div class="panels-container" id="panels-container">
+            <div class="panel" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1522124624696-7ea32eb9592c?q=80&w=1974&auto=format&fit=crop');">
+                <div class="panel-content">
+                    <h3 class="text-5xl serif mb-4 accent-text">1947</h3>
+                    <p>Her groundbreaking thesis on stellar nucleosynthesis sent shockwaves through the scientific community, proposing a new model for how stars forge the elements.</p>
+                </div>
+            </div>
+
+            <div class="panel" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1462332420958-a05d1e002413?q=80&w=2070&auto=format&fit=crop');">
+                 <div class="panel-content">
+                    <h3 class="text-5xl serif mb-4 accent-text">1969</h3>
+                    <p>As a key advisor for the Apollo missions, her precise calculations of gravitational forces were instrumental in charting a safe course to the Moon and back.</p>
+                </div>
+            </div>
+
+            <div class="panel" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1451187580459-43490279c0fa?q=80&w=2072&auto=format&fit=crop');">
+                 <div class="panel-content">
+                    <h3 class="text-5xl serif mb-4 accent-text">1990</h3>
+                    <p>The launch of the Reed Space Telescope, her life's magnum opus, opened a new window to the universe, capturing images that would redefine humanity's cosmic perspective.</p>
+                </div>
+            </div>
+
+            <div class="panel" style="background-image: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1462331940025-496dfbfc7564?q=80&w=1848&auto=format&fit=crop');">
+                 <div class="panel-content">
+                    <h3 class="text-5xl serif mb-4 accent-text">Legacy</h3>
+                    <p>Her work continues to inspire, a testament to a life spent in the pursuit of knowledge, forever etched in the fabric of spacetime.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container mx-auto px-6 md:px-12">
+        <section class="content-section">
+             <div class="text-center mb-16">
+                <h2 class="text-5xl serif">The Core Discovery</h2>
+                <p class="text-lg text-secondary-text mt-2">Visualizing the Fabric of Spacetime</p>
+            </div>
+            <div class="w-full h-[70vh] flex items-center justify-center">
+                <canvas id="star-canvas"></canvas>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="order-2 md:order-1 h-[60vh] rounded-lg overflow-hidden">
+                    <img src="https://images.unsplash.com/photo-1506784983877-45594efa4cbe?q=80&w=2068&auto=format&fit=crop" alt="Person writing in a book" class="w-full h-full object-cover" id="voice-img">
+                </div>
+                <div class="order-1 md:order-2 pl-8">
+                    <h3 class="text-5xl serif mb-4">A Global Voice</h3>
+                    <p class="text-lg text-secondary-text leading-relaxed">Beyond the observatory, Dr. Reed was a prolific author and captivating speaker. Her books, including the seminal 'Echoes of the Big Bang', translated complex astrophysics into poetic prose, making the universe accessible to all.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="content-section text-center">
+            <h2 class="text-5xl serif mb-16">A Life in Pictures</h2>
+            <div class="gallery-grid">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1609000142140-fb449c139c82?q=80&w=2070&auto=format&fit=crop" alt="Telescope detail"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1444703686981-a3abbc4d4fe3?q=80&w=2070&auto=format&fit=crop" alt="Milky Way"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1504333638930-c8787321eee0?q=80&w=2070&auto=format&fit=crop" alt="Observatory dome"></div>
+            </div>
+        </section>
+
+        <section class="content-section quote-section flex items-center justify-center">
+             <blockquote class="text-4xl md:text-7xl serif text-center max-w-5xl mx-auto leading-tight" id="quote-text">
+                "We are stardust, reaching for the stars."
+            </blockquote>
+        </section>
+
+        <section class="content-section">
+            <div class="grid md:grid-cols-2 gap-16">
+                <div>
+                    <h3 class="text-4xl serif mb-6">A Guiding Star</h3>
+                    <p class="text-secondary-text leading-relaxed">She mentored a generation of scientists, instilling in them not just knowledge, but a profound sense of wonder and ethical responsibility. Her lab was as much a classroom for life as it was for physics.</p>
+                </div>
+                 <div>
+                    <h3 class="text-4xl serif mb-6">Honors & Accolades</h3>
+                    <ul class="space-y-3 text-secondary-text">
+                        <li class="flex items-center"><span class="accent-text mr-3">◆</span>Nobel Prize in Physics, 1988</li>
+                        <li class="flex items-center"><span class="accent-text mr-3">◆</span>Presidential Medal of Freedom, 1995</li>
+                        <li class="flex items-center"><span class="accent-text mr-3">◆</span>Gold Medal of the Royal Astronomical Society, 2001</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="py-20 bg-panel-bg mt-20">
+        <div class="container mx-auto px-6 md:px-12 text-center text-secondary-text">
+            <h3 class="text-4xl serif text-primary-text mb-4">Dr. Evelyn Reed</h3>
+            <p>1925 - 2024</p>
+            <p class="mt-8 text-sm">This tribute was created with admiration. All content is for fictional, demonstrative purposes.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
